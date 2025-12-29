@@ -1,0 +1,27 @@
+.uc-mob-nav .t450__right_descr a[href^="https"]{
+    position: relative;
+    padding-left: 28px;
+}
+
+.uc-mob-nav .t450__right_descr a[href^="https"]:before{
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    background: url('https://static.tildacdn.com/tild6536-3835-4232-b734-326162373037/expand-arrows_1.svg') center no-repeat;
+    background-size: contain;
+    top: 3px;
+    left: 0;
+    content: '';
+}
+
+.t-menu__link-item {
+    line-height: 1.3333333333;
+    
+}
+
+@media screen and (max-width: 639px) {
+    .uc-mob-nav .t450__menu__content {
+        top: 0 !important;
+        right: 0 !important;
+    }
+}

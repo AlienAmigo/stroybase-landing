@@ -1,0 +1,19 @@
+User-Agent: *
+Disallow: /page38678037.html
+Disallow: /page38678051.html
+Disallow: /page49106643.html
+Disallow: /free-reg-sro
+Disallow: /tilda/form*
+Disallow: /tilda/rec*
+Disallow: /tilda/click*
+Disallow: /tilda/scroll*
+Disallow: /tilda/popup*
+Disallow: /tilda/cart*
+Disallow: /tilda/product*
+Disallow: /tilda/event*
+Disallow: /*_escaped_fragment_*
+Disallow:
+
+
+Sitemap: http://main.stroycode.ru/sitemap.xml
+Host: main.stroycode.ru

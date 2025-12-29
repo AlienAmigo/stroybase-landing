@@ -1,0 +1,110 @@
+.cta {
+  margin: 56px 0;
+  padding: 48px;
+  background: $bg-color-blue;
+  border-radius: 16px;
+
+  &__title {
+    margin-bottom: 16px;
+  }
+
+  &__button {
+    margin-top: 24px;
+  }
+}
+
+.cta-gift {
+  display: flex;
+  position: relative;
+  margin: 56px 0;
+  padding: 48px 0 48px 48px;
+  background: #e0fcff;
+  border-radius: 16px;
+  overflow: hidden;
+
+  &:before {
+    position: absolute;
+    width: 436px;
+    height: 436px;
+    top: -240px;
+    right: -150px;
+    background: linear-gradient(239.57deg, #D0E9FF 43.51%, #E0E9FF 81.66%);
+    background: linear-gradient(239.57deg, #90E3EC 43.51%, #B4F8FF 81.66%);
+    opacity: 0.4;
+    border-radius: 100%;
+    content: '';
+  }
+
+  &__inner {
+    position: relative;
+    z-index: 2;
+
+  }
+
+  &__picture {
+    position: relative;
+    flex: 0 0 298px;
+    padding: 0 24px;
+    z-index: 2;
+  }
+
+  &__img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+  }
+
+  &__title {
+    margin-bottom: 16px;
+    //font-size: 32px;
+    //line-height: 1.25;
+  }
+
+  &__button {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: $lg) {
+  .cta-gift {
+    &__desc {
+      font-size: 16px;
+    }
+
+    &__picture {
+      flex-basis: 206px;
+    }
+  }
+}
+
+@media (max-width: $sm) {
+  .cta-gift {
+    flex-wrap: wrap;
+    border-radius: 10px;
+    padding: 32px 80px;
+    justify-content: center;
+    text-align: center;
+
+    &__inner {
+      flex-basis: 100%;
+    }
+
+    &__picture {
+      padding-top: 32px;
+    }
+  }
+}
+
+@media (max-width: $xs) {
+  .cta-gift {
+    padding-right: 32px;
+    padding-left: 32px;
+  }
+}
+
+@media (max-width: $xxs) {
+  .cta-gift {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}

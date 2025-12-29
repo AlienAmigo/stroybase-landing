@@ -1,0 +1,32 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page38676078.html
+
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^personal$ page38677942.html [NC]
+RewriteRule ^personal/$ page38677942.html [NC]
+
+RewriteRule ^privacy-policy$ page38677968.html [NC]
+RewriteRule ^privacy-policy/$ page38677968.html [NC]
+
+RewriteRule ^nerud$ page41715243.html [NC]
+RewriteRule ^nerud/$ page41715243.html [NC]
+
+RewriteRule ^3-sposoba$ page42072274.html [NC]
+RewriteRule ^3-sposoba/$ page42072274.html [NC]
+
+RewriteRule ^bs$ page46904239.html [NC]
+RewriteRule ^bs/$ page46904239.html [NC]
+
+RewriteRule ^free-reg-sro$ page49106643.html [NC]
+RewriteRule ^free-reg-sro/$ page49106643.html [NC]
+
+RewriteRule ^anketa-sro$ page49316225.html [NC]
+RewriteRule ^anketa-sro/$ page49316225.html [NC]
+
+

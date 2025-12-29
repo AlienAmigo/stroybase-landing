@@ -1,0 +1,132 @@
+.btn {
+  position: relative;
+  display: inline-block;
+  padding: 10px 16px;
+  border: 0;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.2857142857;
+  text-align: center;
+  border-radius: 5px;
+  transition: background-color .15s ease;
+  cursor: pointer;
+
+  &__inner {
+    position: relative;
+    display: inline-block;
+    padding-right: 22px;
+
+    &:before {
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      margin-top: -8px;
+      top: 50%;
+      right: 0;
+      content: '';
+    }
+
+    &.--dark:before {
+      background: url("../img/arrow-right-white.svg") center;
+    }
+
+    &.--blue:before {
+      background: url("../img/arrow-right-white.svg") center;
+    }
+
+    &.--light:before {
+      background: url("../img/arrow-right.svg") center;
+    }
+
+    &.--gift:before {
+      background: url("../img/arrow-right-dark.svg") center;
+    }
+  }
+
+  &.--dark {
+    color: #fff;
+    background: $bg-dark-blue;
+  }
+
+  &.--blue {
+    color: #fff;
+    background: $bg-blue;
+  }
+
+  &.--light {
+    color: $text-color-dark-blue;
+    background-color: #f1f9fd;
+
+    &:hover {
+      background-color: darken(#f1f9fd, 2);
+    }
+  }
+
+  &.--gift {
+    color: $text-color-base;
+    background-color: #6de8ee;
+  }
+
+  &:hover &__inner {
+    &:before {
+      animation: btn .8s ease-in-out infinite;
+    }
+  }
+
+  &.--mid {
+    min-width: 142px;
+    padding: 15px 20px;
+  }
+
+  &.--w100 {
+    width: 100%;
+  }
+
+  &[disabled] {
+    background: #868686;
+  }
+
+  &[disabled] &__inner {
+    animation: none;
+  }
+}
+
+.btn-more-big {
+  display: flex;
+  min-height: 56px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  background-color: $bg-color-blue;
+
+  &__text {
+    position: relative;
+    padding-right: 34px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.7142857143;
+
+    color: $text-color-dark-blue;
+
+    &:before {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 24px;
+      height: 24px;
+      background: url("../img/btn-more-big.svg") center;
+      content: '';
+    }
+  }
+}
+
+@keyframes btn {
+  0% {
+    transform: translateX(-4px);
+    opacity: .4;
+  }
+  60%, 100% {
+    transform: translateX(4px);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,24 @@
+.pswp {
+  &__bg {
+    background: rgba($color-theme-base, .3);
+  }
+
+  &__top-bar{
+    background: rgba($color-theme-base, .1);
+  }
+
+  &__dynamic-caption--overlay {
+    background: rgba($color-theme-base, .1);
+  }
+
+  &__dynamic-caption {
+    color: #fff;
+  }
+
+  &__caption__text {
+  }
+
+  & &__hide-on-close {
+    opacity: 1;
+  }
+}

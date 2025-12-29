@@ -1,0 +1,27 @@
+.faq-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+
+  &__item {
+    width: 33.33334%;
+    padding: 0 15px;
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: $lg) {
+  .faq-list {
+    &__item {
+      width: 50%;
+    }
+  }
+}
+
+@media (max-width: $sm) {
+  .faq-list {
+    &__item {
+      width: 100%;
+    }
+  }
+}

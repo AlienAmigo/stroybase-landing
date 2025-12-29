@@ -1,0 +1,42 @@
+.pagination {
+  display: flex;
+  justify-content: center;
+
+  .page-numbers {
+    height: 48px;
+    min-width: 48px;
+    padding: 10px 2px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 2;
+    color: $text-color-dark-blue;
+    text-align: center;
+    border-radius: 15px;
+    margin-right: 1px;
+    background-color: $bg-color-blue;
+
+
+    &.prev {
+      background: url("../img/prev.svg") center no-repeat $bg-color-blue;
+    }
+
+    &.next {
+      background: url("../img/next.svg") center no-repeat $bg-color-blue;
+    }
+  }
+
+  span.page-numbers {
+    color: #fff;
+    background-color: rgba($color-theme-blue, .5);
+  }
+
+  a.page-numbers:not(.prev):not(.next) {
+    transition: color $transition-base, background-color $transition-base;
+
+    &:hover {
+      color: #fff;
+      background-color: rgba($color-theme-blue, .5);
+    }
+  }
+}
+

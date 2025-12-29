@@ -1,0 +1,29 @@
+.tag-nav {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -8px;
+  margin-bottom: 16px;
+
+  &__item {
+    margin-right: 8px;
+    margin-bottom: 8px;
+
+    &:nth-child(1) {
+      margin-right: 16px;
+      font-family: $font-base;
+      font-size: 16px;
+      line-height: 1.5625;
+    }
+  }
+}
+
+@media (max-width: $xs) {
+  .tag-nav {
+    &__item {
+
+      &:nth-child(1) {
+        width: 100%;
+      }
+    }
+  }
+}

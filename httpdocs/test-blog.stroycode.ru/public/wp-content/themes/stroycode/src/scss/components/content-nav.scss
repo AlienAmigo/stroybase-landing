@@ -1,0 +1,270 @@
+.content-nav {
+  margin-top: 24px;
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0 -12px;
+    list-style-type: none;
+  }
+
+  &__item {
+    width: 33.333334%;
+    padding: 0 12px;
+    margin-bottom: 24px;
+
+    &.--wide {
+      width: 50%;
+    }
+  }
+
+  &__link {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 96px;
+    padding: 8px 32px;
+    font-family: $font-theme;
+    font-weight: 700;
+    color: $text-color-base;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+
+    &:after {
+      position: absolute;
+      width: 436px;
+      height: 436px;
+      top: -260px;
+      right: -148px;
+      border-radius: 100%;
+      content: '';
+    }
+
+    &.--dark {
+      background: linear-gradient(283.56deg, #B1C7FF -0.08%, #E3F2FF 100%);
+
+      &:after {
+	background: linear-gradient(239.38deg, #B1C7FF 43.4%, #E3F2FF 84.7%);
+	opacity: 0.5;
+      }
+    }
+
+    &.--blue {
+      background: linear-gradient(283.66deg, #BDD0FF 0.08%, #E5F4FF 99.92%);
+
+      &:after {
+	background: linear-gradient(239.8deg, #BDD0FF 43.54%, #E5F4FF 84.64%);
+	opacity: 0.5;
+      }
+    }
+
+    &.--violet {
+      background: linear-gradient(283.56deg, #BBBEFF 0%, #E8EBFF 100.08%);
+
+      &:after {
+	background: linear-gradient(239.57deg, #BBBEFF 43.64%, #E3E8FF 82.99%);
+      }
+    }
+
+    &.--icon {
+      padding: 8px 32px 8px 32px + 80px + 24px;
+
+      &:before {
+	position: absolute;
+	width: 80px;
+	height: 80px;
+	margin-top: -40px;
+	top: 50%;
+	left: 32px;
+	content: '';
+	z-index: 1;
+      }
+    }
+
+    &.--icon-documentation {
+      &:before {
+	background-image: url("../img/content-nav--documentation.svg");
+      }
+    }
+
+    &.--icon-support {
+      &:before {
+	background-image: url("../img/content-nav--support.svg");
+      }
+    }
+
+    &.--icon-order {
+      &:before {
+	background-image: url("../img/content-nav--order.svg");
+      }
+    }
+
+    &.--icon-telegram {
+      &:before {
+	background-image: url("../img/content-nav--telegram.svg");
+      }
+    }
+
+    &.--icon-events {
+      &:before {
+	background-image: url("../img/content-nav--events.svg");
+      }
+    }
+
+    &.--icon-big {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: space-between;
+      height: 100%;
+      padding: 32px 32px 32px 32px + 100px + 24px;
+      min-height: 164px;
+
+      &:before {
+	position: absolute;
+	width: 100px;
+	height: 100px;
+	margin-top: -50px;
+	top: 50%;
+	left: 32px;
+	content: '';
+	z-index: 1;
+      }
+    }
+
+    &.--icon-big-kb {
+      &:before {
+	background-image: url("../img/content-nav--kb.svg");
+      }
+    }
+
+    &.--icon-big-tsus {
+      &:before {
+	background-image: url("../img/content-nav--tsus.svg");
+      }
+    }
+
+    &.--icon-big-isup {
+      &:before {
+	background-image: url("../img/content-nav--isup.svg");
+      }
+    }
+  }
+
+  &__text {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    line-height: 1.1111111111;
+    z-index: 2;
+
+    &.--base {
+      font-size: 18px;
+    }
+
+    &.--big {
+      font-size: 24px;
+    }
+
+    &.--left {
+      text-align: left;
+    }
+  }
+
+  &__more {
+    position: relative;
+    margin-top: 24px;
+    z-index: 2;
+  }
+}
+
+@media (max-width: $md) {
+  .content-nav {
+    &__item {
+      &.--wide {
+	width: 100%;
+      }
+    }
+
+    &__link {
+      height: 100%;
+      padding: 20px;
+      min-height: 0;
+
+      &:after {
+	top: -260px;
+	right: -288px;
+      }
+
+      &.--icon {
+	padding: 108px 20px 20px;
+
+	&:before {
+	  top: 20px;
+	  left: 50%;
+	  margin-top: 0;
+	  margin-left: -40px;
+	}
+      }
+    }
+  }
+}
+
+@media (max-width: $xs) {
+  .content-nav {
+    margin-top: 16px;
+
+    &__item {
+      width: 100%;
+      margin-bottom: 16px;
+    }
+
+    &__link {
+      min-height: 76px;
+      padding: 8px 16px;
+      justify-content: flex-start;
+
+      &:after {
+	top: -260px;
+	left: 66px;
+	right: auto;
+      }
+
+      &.--icon {
+	padding: 8px 16px 8px 84px;
+
+	&:before {
+	  width: 60px;
+	  height: 60px;
+	  top: 50%;
+	  left: 16px;
+	  margin-top: -30px;
+	  margin-left: 0;
+	  background-size: contain;
+	}
+      }
+
+      &.--icon-big {
+	padding: 148px 20px 20px;
+	align-items: center;
+
+	&:before {
+	  top: 20px;
+	  left: 50%;
+	  margin-top: 0;
+	  margin-left: -50px;
+	}
+      }
+    }
+
+    &__text {
+      text-align: left;
+
+      &.--left {
+	text-align: center;
+      }
+    }
+  }
+}

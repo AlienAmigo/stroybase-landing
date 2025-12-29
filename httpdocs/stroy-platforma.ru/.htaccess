@@ -1,0 +1,13 @@
+# Редирект с http на https создан автоматически при заказе бесплатного ssl-сертификата
+
+
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page31046928.html
+
+RewriteEngine On
+
+RewriteRule ^favicon.ico$ https://static.tildacdn.com/tild3636-3433-4163-a134-376664376539/SP-_2_.ico [R=302,L]
+# Конец редиректа
+

@@ -1,0 +1,33 @@
+.home-intro {
+  display: flex;
+
+  &__title {
+    width: 212px;
+    margin-right: 48px;
+  }
+
+  &__text {
+
+  }
+}
+
+@media (max-width: $md) {
+  .home-intro {
+    flex-direction: column;
+
+    &__title {
+      width: auto;
+      margin-right: 0;
+    }
+  }
+}
+
+
+@media (max-width: $sm) {
+  .home-intro {
+    &__text{
+      font-size: 14px;
+      line-height: 16px;
+    }
+  }
+}

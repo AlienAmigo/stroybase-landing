@@ -1,0 +1,96 @@
+.wrapper {
+  padding-top: 127px;
+  overflow-x: hidden;
+
+  &.--lead-magnet {
+    overflow-x: inherit;
+  }
+}
+
+.container {
+  max-width: 1140px;
+  padding: 0 15px;
+  margin: 0 auto;
+
+  &_home {
+
+  }
+}
+
+.mb-1 {
+  margin-bottom: $mb-base;
+}
+
+.mb-2 {
+  margin-bottom: 2 * $mb-base !important;
+}
+
+.mb-3 {
+  margin-bottom: 3 * $mb-base;
+}
+
+.mb-4 {
+  margin-bottom: 4 * $mb-base;
+}
+
+.mt-1 {
+  margin-top: $mb-base;
+}
+
+.mt-3 {
+  margin-top: 3 * $mb-base;
+}
+
+.mt-4 {
+  margin-top: 4 * $mb-base;
+}
+
+@media (max-width: 1140px + ($sidebar-outer-width) * 2 + 30px) {
+  .container {
+    &--main {
+      margin-left: $sidebar-width;
+    }
+  }
+}
+
+@media (max-width: 1140px + $sidebar-outer-width + 30px) {
+  .container {
+    &--main {
+      margin-left: auto;
+    }
+  }
+}
+
+@media (max-width: $lg) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: $md) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: $sm) {
+  .wrapper {
+    padding-top: 70px + 24px;
+
+    &--home {
+      padding-top: 70px;
+    }
+  }
+
+  .container {
+    max-width: 620px;
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+@media (max-width: $xs) {
+  .container {
+    max-width: 480px;
+  }
+}

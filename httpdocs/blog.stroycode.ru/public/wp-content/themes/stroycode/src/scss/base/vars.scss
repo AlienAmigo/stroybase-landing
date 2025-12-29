@@ -1,0 +1,55 @@
+// fonts
+$font-base: 'Bitter';
+$font-theme: 'Raleway';
+
+// color schemes
+$color-theme-base: #7c78da;
+$color-theme-light: #6DE8EE;
+$color-theme-blue: $color-theme-base;
+$border-color-base: #DCE0E9;
+
+// bg colors
+$bg-color-blue: #F0F7FF;
+$bg-color-grey: #f0f1fa;
+$bg-dark-blue: $color-theme-base;
+$bg-blue: $color-theme-blue;
+
+$bg-color-dark: #3a2a60;
+
+// text colors
+$text-color-base: #1E1E1E;
+$text-color-dark-blue: $color-theme-base;
+$text-color-blue: $color-theme-blue;
+$text-color-grey: #7E8389;
+$text-color-red: red;
+$article-text-color: #272727;
+
+// layout
+$site-width-xl: 1110px;
+
+// header
+$header-height: 88px;
+$header-height-sm: 70px;
+
+// sidebar
+$sidebar-width: 384px;
+$sidebar-outer-width: $sidebar-width;
+
+// margins
+$mb-base: 16px;
+
+// transitions
+$transition-base: .15s linear;
+
+// z-index
+$z-index-base: 990;
+
+// breakpoints
+$xxl: 1600px - 1;
+$lg: 1200px - 1;
+$md: 992px - 1;
+$sm: 768px - 1;
+$xs: 640px - 1;
+$xs425: 425px - 1;
+$xs414: 414px - 1;
+$xxs: 375px - 1;

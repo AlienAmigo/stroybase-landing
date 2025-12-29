@@ -1,0 +1,8 @@
+85.193.95.8 - - [05/Apr/2023:09:19:19 +0300] "GET / HTTP/1.0" 200 244 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.5112.79 Safari/537.36"
+85.193.95.8 - - [05/Apr/2023:09:19:19 +0300] "GET / HTTP/1.0" 200 244 "http://stroycode.ru/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/104.0.5112.79 Safari/537.36"
+20.164.224.91 - - [05/Apr/2023:14:03:48 +0300] "GET /.env HTTP/1.0" 404 300068 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:77.0) Gecko/20100101 Firefox/77.0"
+20.164.224.91 - - [05/Apr/2023:14:03:49 +0300] "GET /wp-content/ HTTP/1.0" 404 300068 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:77.0) Gecko/20100101 Firefox/77.0"
+188.187.116.100 - - [05/Apr/2023:16:09:08 +0300] "GET / HTTP/1.0" 200 244 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+188.187.116.100 - - [05/Apr/2023:16:09:08 +0300] "GET /favicon.ico HTTP/1.0" 404 300068 "http://stroycode.ru/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+3.250.46.137 - - [05/Apr/2023:16:11:37 +0300] "GET / HTTP/1.0" 200 244 "-" "Plesk screenshot bot https://support.plesk.com/hc/en-us/articles/10301006946066"
+3.250.46.137 - - [05/Apr/2023:16:11:37 +0300] "GET / HTTP/1.0" 200 244 "http://stroycode.ru/" "Plesk screenshot bot https://support.plesk.com/hc/en-us/articles/10301006946066"

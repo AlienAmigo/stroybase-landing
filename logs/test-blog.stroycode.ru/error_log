@@ -1,0 +1,129 @@
+[Mon Mar 25 16:17:04.060897 2024] [ssl:warn] [pid 19906:tid 140241343592576] AH01909: RSA certificate configured for test-blog.stroycode.ru:443 does NOT include an ID which matches the server name
+[Tue Mar 26 11:30:10.857713 2024] [autoindex:error] [pid 24804:tid 140360378402560] [client 31.163.5.2:35498] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive
+[Tue Mar 26 11:30:11.087028 2024] [autoindex:error] [pid 25015:tid 140360470722304] [client 31.163.5.2:35518] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive, referer: http://test-blog.stroycode.ru/
+[Tue Mar 26 11:31:40.372548 2024] [autoindex:error] [pid 24191:tid 140360479115008] [client 31.163.5.2:50608] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive
+[Tue Mar 26 11:31:40.499430 2024] [autoindex:error] [pid 23519:tid 140360479115008] [client 31.163.5.2:50618] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive, referer: http://test-blog.stroycode.ru/
+[Tue Mar 26 11:31:41.512254 2024] [autoindex:error] [pid 23550:tid 140360529471232] [client 31.163.5.2:50680] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive
+[Tue Mar 26 11:31:41.645043 2024] [autoindex:error] [pid 23579:tid 140360395187968] [client 31.163.5.2:50690] AH01276: Cannot serve directory /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/: No matching DirectoryIndex (index.html,index.shtml,index.cfm,index.php,index.htm) found, and server-generated directory index forbidden by Options directive, referer: http://test-blog.stroycode.ru/
+[Tue Mar 26 15:03:45.891482 2024] [fcgid:warn] [pid 31929:tid 140360621582080] (32)Broken pipe: [client 31.163.5.2:43330] mod_fcgid: ap_pass_brigade failed in handle_request_ipc function, referer: https://test-blog.stroycode.ru/wp-admin/post.php?post=8&action=edit
+[Wed Apr 10 11:05:33.332736 2024] [fcgid:warn] [pid 7558:tid 139844160300800] (32)Broken pipe: [client 90.151.145.26:57264] mod_fcgid: ap_pass_brigade failed in handle_request_ipc function
+[Wed Apr 10 12:38:45.566144 2024] [fcgid:warn] [pid 24491:tid 139844151908096] (32)Broken pipe: [client 90.151.145.26:53952] mod_fcgid: ap_pass_brigade failed in handle_request_ipc function, referer: https://test-blog.stroycode.ru/wp-admin/post-new.php?post_type=page
+[Wed Apr 10 12:38:45.629935 2024] [fcgid:warn] [pid 8817:tid 139844143515392] (32)Broken pipe: [client 90.151.145.26:53954] mod_fcgid: ap_pass_brigade failed in handle_request_ipc function, referer: https://test-blog.stroycode.ru/wp-admin/post-new.php?post_type=page
+[Thu Apr 11 11:35:35.684934 2024] [fcgid:warn] [pid 26495:tid 140081356531456] (32)Broken pipe: [client 90.151.145.26:56078] mod_fcgid: ap_pass_brigade failed in handle_request_ipc function
+[Sat Jun 22 19:43:25.144076 2024] [cgid:error] [pid 19618:tid 139737844299520] [client 193.233.233.120:41434] AH01264: script not found or unable to stat: /var/www/cgi-bin/.env
+[Sat Jun 22 19:43:25.480758 2024] [cgid:error] [pid 19646:tid 139737717249792] [client 193.233.233.120:53724] AH01264: script not found or unable to stat: /var/www/cgi-bin/.env
+[Wed Jul 10 05:03:29.612185 2024] [cgid:error] [pid 19912:tid 139658351105792] [client 193.233.233.120:34298] AH01264: script not found or unable to stat: /var/www/cgi-bin/.env
+[Mon Jan 06 15:40:27.954068 2025] [authz_core:error] [pid 18444:tid 139629286078208] [client 193.41.206.36:44092] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Wed Feb 12 05:44:17.030774 2025] [auth_basic:error] [pid 13864:tid 140424828122880] [client 31.31.198.209:58520] AH01618: user  not found: /
+[Wed Feb 12 05:44:40.180103 2025] [auth_basic:error] [pid 13257:tid 140424853300992] [client 31.31.198.209:34044] AH01618: user  not found: /
+[Fri Mar 21 19:46:20.779278 2025] [cgid:error] [pid 13411:tid 140599571212032] [client 170.39.218.98:43974] AH01264: script not found or unable to stat: /var/www/cgi-bin/phpinfo.php
+[Fri Mar 21 19:46:36.688915 2025] [authz_core:error] [pid 13383:tid 140599546033920] [client 170.39.218.98:46166] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sat Mar 22 02:10:42.294541 2025] [cgid:error] [pid 3910:tid 140495527327488] [client 170.39.218.98:59760] AH01264: script not found or unable to stat: /var/www/cgi-bin/phpinfo.php
+[Sat Mar 22 02:10:44.578391 2025] [authz_core:error] [pid 4364:tid 140495393044224] [client 170.39.218.98:60166] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sat Mar 22 17:33:24.424642 2025] [cgid:error] [pid 11777:tid 140495468578560] [client 170.39.218.176:45260] AH01264: script not found or unable to stat: /var/www/cgi-bin/phpinfo.php
+[Sat Mar 22 17:33:27.773474 2025] [authz_core:error] [pid 1734:tid 140495502149376] [client 170.39.218.176:45976] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sun Mar 23 01:37:12.188871 2025] [cgid:error] [pid 21941:tid 140102305302272] [client 170.39.218.176:58850] AH01264: script not found or unable to stat: /var/www/cgi-bin/phpinfo.php
+[Sun Mar 23 01:37:15.998391 2025] [authz_core:error] [pid 18614:tid 140102397622016] [client 170.39.218.176:59306] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sun Mar 23 15:35:24.156752 2025] [cgid:error] [pid 24355:tid 140102322087680] [client 170.39.218.138:57284] AH01264: script not found or unable to stat: /var/www/cgi-bin/phpinfo.php
+[Sun Mar 23 15:35:31.980104 2025] [authz_core:error] [pid 23964:tid 140102296909568] [client 170.39.218.138:58426] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Mon Mar 24 03:41:12.910003 2025] [authz_core:error] [pid 5908:tid 140611751487232] [client 170.39.218.246:41506] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Mon Mar 24 03:45:56.291359 2025] [authz_core:error] [pid 5851:tid 140611633989376] [client 170.39.218.246:47912] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Mon Mar 24 06:37:37.250002 2025] [authz_core:error] [pid 30016:tid 140611882592000] [client 170.39.218.246:38968] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Tue Mar 25 13:02:53.338467 2025] [authz_core:error] [pid 5167:tid 139811685295872] [client 170.39.218.202:58084] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Tue Mar 25 13:07:33.154536 2025] [authz_core:error] [pid 4580:tid 139811710473984] [client 170.39.218.202:44454] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Sat Mar 29 14:20:32.350944 2025] [authz_core:error] [pid 6698:tid 139848346228480] [client 154.83.103.10:37554] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htpasswd
+[Sat Mar 29 14:20:32.518331 2025] [authz_core:error] [pid 6907:tid 139848161588992] [client 154.83.103.10:37576] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sat Mar 29 14:21:13.694711 2025] [authz_core:error] [pid 6907:tid 139848329443072] [client 154.83.103.10:44002] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htpasswd
+[Sat Mar 29 14:21:13.913871 2025] [authz_core:error] [pid 6670:tid 139848178374400] [client 154.83.103.10:44056] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Wed Apr 16 05:47:08.668176 2025] [auth_basic:error] [pid 7390:tid 139914743248640] [client 31.31.198.209:37140] AH01618: user  not found: /
+[Thu Apr 17 04:25:06.968922 2025] [auth_basic:error] [pid 17439:tid 140508275750656] [client 31.31.198.209:51692] AH01618: user  not found: /
+[Fri Apr 18 04:24:28.335904 2025] [auth_basic:error] [pid 28867:tid 140262500173568] [client 31.31.198.209:35752] AH01618: user  not found: /
+[Sat Apr 19 04:25:39.378608 2025] [auth_basic:error] [pid 24911:tid 139631181879040] [client 31.31.198.209:36196] AH01618: user  not found: /
+[Sun Apr 20 04:23:41.671990 2025] [auth_basic:error] [pid 3026:tid 139766045550336] [client 31.31.198.209:37368] AH01618: user  not found: /
+[Mon Apr 21 04:21:17.175974 2025] [auth_basic:error] [pid 18997:tid 140028994897664] [client 31.31.198.209:60828] AH01618: user  not found: /
+[Tue Apr 22 04:21:16.607979 2025] [auth_basic:error] [pid 10135:tid 140669750298368] [client 31.31.198.209:37544] AH01618: user  not found: /
+[Wed Apr 23 04:23:49.424222 2025] [auth_basic:error] [pid 16827:tid 139992675800832] [client 31.31.198.209:47334] AH01618: user  not found: /
+[Thu Apr 24 04:20:49.582808 2025] [auth_basic:error] [pid 29985:tid 140101556332288] [client 31.31.198.209:40116] AH01618: user  not found: /
+[Fri Apr 25 04:21:46.450790 2025] [auth_basic:error] [pid 22683:tid 140366329562880] [client 31.31.198.209:36168] AH01618: user  not found: /
+[Fri Apr 25 04:22:06.245822 2025] [auth_basic:error] [pid 22623:tid 140366346348288] [client 31.31.198.209:37692] AH01618: user  not found: /
+[Thu May 01 05:17:32.111775 2025] [auth_basic:error] [pid 20119:tid 140216270526208] [client 31.31.198.209:57500] AH01618: user  not found: /
+[Thu May 01 05:17:52.869706 2025] [auth_basic:error] [pid 20772:tid 140216379631360] [client 31.31.198.209:58748] AH01618: user  not found: /
+[Sat May 24 03:24:53.783053 2025] [authz_core:error] [pid 5822:tid 140170946897664] [client 170.39.217.210:39456] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htpasswd
+[Sat May 24 03:24:53.958654 2025] [authz_core:error] [pid 6025:tid 140170972075776] [client 170.39.217.210:39476] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sat May 24 16:50:34.986544 2025] [authz_core:error] [pid 2473:tid 140171005646592] [client 170.39.217.210:32786] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htpasswd
+[Sat May 24 16:50:35.352295 2025] [authz_core:error] [pid 2191:tid 140170812614400] [client 170.39.217.210:32796] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Tue May 27 02:40:24.734156 2025] [authz_core:error] [pid 3792:tid 140594898736896] [client 170.39.217.201:42312] AH01630: client denied by server configuration: /usr/share/awstats/wwwroot/cgi-bin/.env
+[Tue May 27 08:02:21.921451 2025] [authz_core:error] [pid 11342:tid 140594999449344] [client 170.39.217.204:57280] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htpasswd
+[Tue May 27 08:02:22.111713 2025] [authz_core:error] [pid 11311:tid 140594965878528] [client 170.39.217.204:57308] AH01630: client denied by server configuration: /var/www/vhosts/u1835287.plsk.regruhosting.ru/httpdocs/test-blog.stroycode.ru/public/.htaccess
+[Sun Jun 29 20:18:08.641605 2025] [cgid:error] [pid 31467:tid 140524675012352] [client 24.83.200.235:45276] AH01264: script not found or unable to stat: /var/www/cgi-bin/ALFA_DATA
+[Mon Jun 30 05:49:56.244955 2025] [cgid:error] [pid 28980:tid 139658702264064] [client 171.244.57.232:36782] AH01264: script not found or unable to stat: /var/www/cgi-bin/ALFA_DATA
+[Mon Jul 07 02:28:10.764816 2025] [cgid:error] [pid 26144:tid 140105706080000] [client 192.250.231.9:40366] AH01264: script not found or unable to stat: /var/www/cgi-bin/ALFA_DATA
+[Wed Jul 16 05:06:50.018822 2025] [auth_basic:error] [pid 618:tid 140622956025600] [client 31.31.198.209:58728] AH01618: user  not found: /
+[Fri Jul 18 03:57:04.857570 2025] [auth_basic:error] [pid 10491:tid 140035084953344] [client 31.31.198.209:59152] AH01618: user  not found: /
+[Sat Jul 19 03:53:57.602417 2025] [auth_basic:error] [pid 21724:tid 140236612871936] [client 31.31.198.209:54462] AH01618: user  not found: /
+[Sun Jul 20 03:52:28.837674 2025] [auth_basic:error] [pid 18418:tid 140062993848064] [client 31.31.198.209:58704] AH01618: user  not found: /
+[Mon Jul 21 03:53:09.037114 2025] [auth_basic:error] [pid 25495:tid 140549726078720] [client 31.31.198.209:48564] AH01618: user  not found: /
+[Tue Jul 22 03:52:38.789731 2025] [auth_basic:error] [pid 13737:tid 139959310718720] [client 31.31.198.209:50382] AH01618: user  not found: /
+[Wed Jul 23 03:55:30.633837 2025] [auth_basic:error] [pid 12994:tid 139743220111104] [client 31.31.198.209:60676] AH01618: user  not found: /
+[Fri Jul 25 03:54:51.951195 2025] [auth_basic:error] [pid 2568:tid 140472768997120] [client 31.31.198.209:59768] AH01618: user  not found: /
+[Sat Jul 26 03:53:35.391427 2025] [auth_basic:error] [pid 9710:tid 139646314161920] [client 31.31.198.209:33362] AH01618: user  not found: /
+[Sun Jul 27 03:50:51.334504 2025] [auth_basic:error] [pid 5299:tid 139765936477952] [client 31.31.198.209:49464] AH01618: user  not found: /
+[Mon Jul 28 03:51:09.728454 2025] [auth_basic:error] [pid 14162:tid 140071723751168] [client 31.31.198.209:55614] AH01618: user  not found: /
+[Tue Jul 29 03:54:11.436360 2025] [auth_basic:error] [pid 8799:tid 140091901081344] [client 31.31.198.209:59898] AH01618: user  not found: /
+[Wed Jul 30 03:58:44.912698 2025] [auth_basic:error] [pid 1642:tid 140495049107200] [client 31.31.198.209:43802] AH01618: user  not found: /
+[Thu Jul 31 03:54:58.161029 2025] [auth_basic:error] [pid 694:tid 140082337986304] [client 31.31.198.209:45932] AH01618: user  not found: /
+[Fri Aug 01 03:52:38.488497 2025] [auth_basic:error] [pid 7903:tid 139736154253056] [client 31.31.198.209:39024] AH01618: user  not found: /
+[Sat Aug 02 03:50:53.862327 2025] [auth_basic:error] [pid 9609:tid 140034092463872] [client 31.31.198.209:37080] AH01618: user  not found: /
+[Sun Aug 03 03:50:07.804096 2025] [auth_basic:error] [pid 22363:tid 140001807349504] [client 31.31.198.209:56138] AH01618: user  not found: /
+[Mon Aug 04 03:51:13.765758 2025] [auth_basic:error] [pid 552:tid 139692267763456] [client 31.31.198.209:54804] AH01618: user  not found: /
+[Tue Aug 05 03:52:05.384098 2025] [auth_basic:error] [pid 27901:tid 139704355751680] [client 31.31.198.209:49124] AH01618: user  not found: /
+[Wed Aug 06 04:46:38.374850 2025] [auth_basic:error] [pid 14522:tid 139663743788800] [client 31.31.198.209:42332] AH01618: user  not found: /
+[Thu Aug 07 03:58:52.043938 2025] [auth_basic:error] [pid 10862:tid 139802086659840] [client 31.31.198.209:52972] AH01618: user  not found: /
+[Fri Aug 08 03:54:22.151581 2025] [auth_basic:error] [pid 28839:tid 140608295364352] [client 31.31.198.209:46944] AH01618: user  not found: /
+[Sat Aug 09 03:53:47.498999 2025] [auth_basic:error] [pid 26377:tid 139979829245696] [client 31.31.198.209:34562] AH01618: user  not found: /
+[Sun Aug 10 03:52:01.353031 2025] [auth_basic:error] [pid 19136:tid 139947010336512] [client 31.31.198.209:42626] AH01618: user  not found: /
+[Mon Aug 11 03:58:43.324982 2025] [auth_basic:error] [pid 16302:tid 140145177061120] [client 31.31.198.209:58240] AH01618: user  not found: /
+[Tue Aug 12 03:54:04.401911 2025] [auth_basic:error] [pid 13793:tid 140036896892672] [client 31.31.198.209:36562] AH01618: user  not found: /
+[Wed Aug 13 03:55:43.497941 2025] [auth_basic:error] [pid 30013:tid 140341688768256] [client 31.31.198.209:46480] AH01618: user  not found: /
+[Thu Aug 14 03:52:54.505398 2025] [auth_basic:error] [pid 27673:tid 139632238900992] [client 31.31.198.209:53346] AH01618: user  not found: /
+[Fri Aug 15 03:51:41.036057 2025] [auth_basic:error] [pid 26829:tid 140373087155968] [client 31.31.198.209:41130] AH01618: user  not found: /
+[Sat Aug 16 03:50:41.056350 2025] [auth_basic:error] [pid 22775:tid 139754897086208] [client 31.31.198.209:51292] AH01618: user  not found: /
+[Sun Aug 17 03:52:08.493705 2025] [auth_basic:error] [pid 2664:tid 140545032042240] [client 31.31.198.209:39376] AH01618: user  not found: /
+[Mon Aug 18 03:48:11.513196 2025] [auth_basic:error] [pid 15474:tid 140383572956928] [client 31.31.198.209:56512] AH01618: user  not found: /
+[Tue Aug 19 03:54:46.585934 2025] [auth_basic:error] [pid 7915:tid 140478084773632] [client 31.31.198.209:51748] AH01618: user  not found: /
+[Wed Aug 20 03:59:16.914285 2025] [auth_basic:error] [pid 26985:tid 140475461777152] [client 31.31.198.209:35186] AH01618: user  not found: /
+[Thu Aug 21 03:59:21.244984 2025] [auth_basic:error] [pid 1821:tid 140258674935552] [client 31.31.198.209:47072] AH01618: user  not found: /
+[Fri Aug 22 03:54:13.691289 2025] [auth_basic:error] [pid 18345:tid 140141083453184] [client 31.31.198.209:54766] AH01618: user  not found: /
+[Sat Aug 23 03:57:11.770602 2025] [auth_basic:error] [pid 32128:tid 139947138868992] [client 31.31.198.209:55464] AH01618: user  not found: /
+[Sun Aug 24 03:53:30.698827 2025] [auth_basic:error] [pid 13392:tid 139822509250304] [client 31.31.198.209:52350] AH01618: user  not found: /
+[Mon Aug 25 03:53:36.156808 2025] [auth_basic:error] [pid 6912:tid 140069072967424] [client 31.31.198.209:49866] AH01618: user  not found: /
+[Tue Aug 26 03:59:25.197238 2025] [auth_basic:error] [pid 6766:tid 140300349540096] [client 31.31.198.209:40932] AH01618: user  not found: /
+[Wed Aug 27 04:01:33.936952 2025] [auth_basic:error] [pid 13132:tid 140144404780800] [client 31.31.198.209:60346] AH01618: user  not found: /
+[Thu Aug 28 03:57:41.641776 2025] [auth_basic:error] [pid 14331:tid 139909683697408] [client 31.31.198.209:43564] AH01618: user  not found: /
+[Fri Aug 29 03:58:29.007419 2025] [auth_basic:error] [pid 24636:tid 140594165794560] [client 31.31.198.209:54778] AH01618: user  not found: /
+[Fri Aug 29 03:58:47.339044 2025] [auth_basic:error] [pid 24717:tid 140593992783616] [client 31.31.198.209:56394] AH01618: user  not found: /
+[Wed Oct 01 06:05:10.559415 2025] [auth_basic:error] [pid 15435:tid 140545657648896] [client 31.31.198.209:52010] AH01618: user  not found: /
+[Wed Oct 01 06:05:31.389036 2025] [auth_basic:error] [pid 15435:tid 140545682827008] [client 31.31.198.209:56614] AH01618: user  not found: /
+[Wed Dec 03 05:07:16.320699 2025] [auth_basic:error] [pid 22773:tid 140425440462592] [client 31.31.198.209:46902] AH01618: user  not found: /
+[Thu Dec 04 04:32:12.039401 2025] [auth_basic:error] [pid 21373:tid 140309946074880] [client 31.31.198.209:35228] AH01618: user  not found: /
+[Fri Dec 05 04:24:36.513722 2025] [auth_basic:error] [pid 10377:tid 140234935150336] [client 31.31.198.209:37322] AH01618: user  not found: /
+[Sat Dec 06 04:11:29.261345 2025] [auth_basic:error] [pid 26563:tid 139791714674432] [client 31.31.198.209:51914] AH01618: user  not found: /
+[Sun Dec 07 04:01:33.259161 2025] [auth_basic:error] [pid 9153:tid 140565018539776] [client 31.31.198.209:55402] AH01618: user  not found: /
+[Mon Dec 08 04:13:48.309511 2025] [auth_basic:error] [pid 8653:tid 140407707002624] [client 31.31.198.209:45752] AH01618: user  not found: /
+[Tue Dec 09 04:22:50.150298 2025] [auth_basic:error] [pid 1964:tid 140673161815808] [client 31.31.198.209:51060] AH01618: user  not found: /
+[Thu Dec 11 04:12:13.421290 2025] [auth_basic:error] [pid 24216:tid 140624787326720] [client 31.31.198.209:37224] AH01618: user  not found: /
+[Fri Dec 12 04:12:20.325605 2025] [auth_basic:error] [pid 14828:tid 139699305801472] [client 31.31.198.209:38170] AH01618: user  not found: /
+[Sat Dec 13 04:14:15.921853 2025] [auth_basic:error] [pid 5630:tid 139963253356288] [client 31.31.198.209:57106] AH01618: user  not found: /
+[Mon Dec 15 04:20:31.248130 2025] [auth_basic:error] [pid 28212:tid 140520405255936] [client 31.31.198.209:37864] AH01618: user  not found: /
+[Tue Dec 16 04:12:21.141982 2025] [auth_basic:error] [pid 20570:tid 139713505060608] [client 31.31.198.209:47550] AH01618: user  not found: /
+[Wed Dec 17 04:11:21.889715 2025] [auth_basic:error] [pid 25348:tid 140117022234368] [client 31.31.198.209:43142] AH01618: user  not found: /
+[Thu Dec 18 04:14:09.060067 2025] [auth_basic:error] [pid 5891:tid 140503175063296] [client 31.31.198.209:35042] AH01618: user  not found: /
+[Fri Dec 19 04:09:37.425902 2025] [auth_basic:error] [pid 24348:tid 140544080574208] [client 31.31.198.209:57076] AH01618: user  not found: /
+[Sat Dec 20 04:09:41.731815 2025] [auth_basic:error] [pid 15567:tid 139991615194880] [client 31.31.198.209:36838] AH01618: user  not found: /
+[Sun Dec 21 04:02:02.239157 2025] [auth_basic:error] [pid 20999:tid 140329457968896] [client 31.31.198.209:42032] AH01618: user  not found: /
+[Mon Dec 22 04:00:51.451904 2025] [auth_basic:error] [pid 15394:tid 140690679838464] [client 31.31.198.209:34580] AH01618: user  not found: /
+[Tue Dec 23 04:05:57.197528 2025] [auth_basic:error] [pid 19104:tid 140414518535936] [client 31.31.198.209:52654] AH01618: user  not found: /
+[Thu Dec 25 04:42:39.964710 2025] [auth_basic:error] [pid 19129:tid 140429081159424] [client 31.31.198.209:53552] AH01618: user  not found: /
+[Fri Dec 26 04:02:54.400032 2025] [auth_basic:error] [pid 22457:tid 140146527598336] [client 31.31.198.209:51686] AH01618: user  not found: /
+[Sat Dec 27 04:01:28.826491 2025] [auth_basic:error] [pid 31059:tid 140694102456064] [client 31.31.198.209:56222] AH01618: user  not found: /
+[Sun Dec 28 04:00:05.483652 2025] [auth_basic:error] [pid 14282:tid 140321259718400] [client 31.31.198.209:54872] AH01618: user  not found: /

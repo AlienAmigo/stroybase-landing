@@ -1,0 +1,386 @@
+.content-styles {
+  font-family: $font-base;
+
+  .wp-block-heading {
+    margin-top: 56px;
+
+    &:first-child {
+      margin-top: 0;
+    }
+
+    & + .wp-block-heading {
+      margin-top: 24px;
+    }
+  }
+
+  a.base-link,
+  a:not([class]) {
+    color: $text-color-blue;
+    border-bottom: 1px solid $color-theme-blue;
+    transition: opacity $transition-base, color $transition-base, border-color $transition-base;
+
+    &:hover {
+      border-color: $text-color-base;
+      color: $text-color-base;
+      opacity: .5;
+    }
+  }
+
+  .wp-block-image,
+  .wp-block-gallery {
+    > a {
+      &:hover {
+	opacity: .85;
+      }
+    }
+  }
+
+  ol, ul {
+    &:not([class]) {
+      &:last-child {
+	margin-bottom: 0;
+      }
+
+      li {
+	&:last-child {
+	  margin-bottom: 0;
+	}
+      }
+    }
+  }
+
+  ul {
+    padding-left: 24px;
+    margin: 0 0 24px;
+    list-style-type: none;
+
+    > li {
+      position: relative;
+      padding-left: 26px;
+      margin-bottom: 12px;
+
+      &:before {
+	position: absolute;
+	width: 10px;
+	height: 2px;
+	top: 14px;
+	left: 0;
+	background-color: $color-theme-blue;
+	content: '';
+      }
+
+      ol,
+      ul {
+	margin-top: 16px;
+      }
+    }
+
+    &.subject-list {
+      padding-left: 0;
+      list-style-type: none;
+
+      > li {
+	margin-bottom: 12px;
+
+	> a,
+	> a:not([class]) {
+	  border-bottom: 1px solid $color-theme-blue;
+	  color: $article-text-color;
+	  transition: opacity $transition-base, color $transition-base, border-color $transition-base;
+
+	  &:hover {
+	    border-color: $text-color-base;
+	    color: $text-color-base;
+	    opacity: .5;
+	  }
+
+	  &[href^="#"] {
+	    border-bottom: 1px dashed $color-theme-blue;
+	  }
+
+	  &.--is-active {
+	    border-bottom-color: transparent;
+	    font-weight: 600;
+	  }
+
+	  &.bb0 {
+	    border-bottom: 0;
+	  }
+	}
+
+	> ol {
+	  margin-top: 16px;
+	  margin-bottom: 0;
+	  padding-left: 40px;
+	  font-size: 16px;
+	  line-height: 1.5;
+
+	  > li {
+	    position: relative;
+	    padding-left: 0;
+	    margin-top: 8px;
+	    margin-bottom: 0;
+
+	    > a,
+	    > a:not([class]) {
+	      color: $article-text-color;
+	      border-bottom: 1px dashed $color-theme-blue;
+	    }
+	  }
+	}
+
+	> ul {
+	  padding: 0;
+
+
+	  > li {
+	    margin: 8px 0 0;
+
+	    &:before {
+	      top: 11px;
+	    }
+
+	  }
+	}
+      }
+    }
+  }
+
+  ol {
+    padding-left: 44px;
+
+    > li {
+      padding-left: 12px;
+      margin-bottom: 12px;
+
+      &:before {
+	display: none;
+	content: normal;
+      }
+
+      > ol {
+	padding-left: 32px;
+	margin-top: 16px;
+
+	> li {
+	  margin-bottom: 8px;
+	  padding-left: 8px;
+
+	  &:before {
+	    display: none;
+	    content: normal;
+	  }
+	}
+      }
+    }
+
+    &.ol-tree,
+    &.subject-list {
+      padding-left: 0;
+      list-style-type: none;
+      counter-reset: item;
+
+      &:last-child {
+	margin-bottom: 0;
+      }
+
+      > li {
+	position: relative;
+	padding-left: 56px;
+	margin-bottom: 16px;
+
+	&:before {
+	  display: block;
+	  position: absolute;
+	  width: 32px;
+	  left: 16px;
+	  text-align: center;
+	  content: counters(item, ".") ". ";
+	  counter-increment: item;
+	}
+
+	&:last-child {
+	  margin-bottom: 0;
+	}
+
+	> a,
+	> a:not([class]) {
+	  border-bottom: 1px solid $color-theme-blue;
+	  color: $article-text-color;
+	  transition: opacity $transition-base, color $transition-base, border-color $transition-base;
+
+	  &:hover {
+	    border-color: $text-color-base;
+	    color: $text-color-base;
+	    opacity: .5;
+	  }
+
+	  &[href^="#"] {
+	    border-bottom: 1px dashed $color-theme-blue;
+	  }
+
+	  &.--is-active {
+	    border-bottom-color: transparent;
+	    font-weight: 600;
+	  }
+
+	  &.bb0 {
+	    border-bottom: 0;
+	  }
+	}
+
+	> ol {
+	  margin-top: 16px;
+	  padding-left: 0;
+	  list-style-type: none;
+	  counter-reset: item;
+
+	  > li {
+	    position: relative;
+	    margin-bottom: 8px;
+	    padding-left: 40px;
+
+	    &:before {
+	      display: block;
+	      position: absolute;
+	      width: 32px;
+	      left: 0;
+	      text-align: center;
+	      content: counters(item, ".") ". ";
+	      counter-increment: item;
+	    }
+	  }
+	}
+
+	> ul {
+	  margin-top: 16px;
+	  margin-bottom: 0;
+	  padding: 0;
+	  font-size: 16px;
+	  line-height: 1.5;
+
+	  > li {
+	    margin: 8px 0 0;
+
+	    &:before {
+	      top: 11px;
+	    }
+
+	    > a,
+	    > a:not([class]) {
+	      color: $article-text-color;
+	      border-bottom: 1px dashed $color-theme-blue;
+	    }
+	  }
+	}
+      }
+
+      &.--lead {
+	> li {
+	  &:first-child {
+	    &:before {
+	      display: none;
+	    }
+
+	    &:after {
+	      display: block;
+	      position: absolute;
+	      width: 24px;
+	      height: 24px;
+	      left: 16px;
+	      top: 4px;
+	      background-image: url("../img/lead-main-icon.svg");
+	      content: '';
+	    }
+	  }
+	}
+      }
+
+      &.--small {
+	font-size: 15px;
+
+	> li {
+	  padding-left: 24px;
+	  margin-bottom: 8px;
+
+	  &:before {
+	    display: block;
+	    width: 16px;
+	    left: 0;
+	  }
+
+	  &:first-child {
+	    &:after {
+	      width: 20px;
+	      height: 20px;
+	      left: -3px;
+	      top: 2px;
+	      background-size: contain;
+	    }
+	  }
+	}
+      }
+
+      &.--mid {
+	font-size: 16px;
+
+	> li {
+	  margin-bottom: 12px;
+
+	  &:before {
+	    display: block;
+	  }
+	}
+      }
+    }
+  }
+}
+
+.wp-block-embed {
+  &.is-provider-youtube {
+    margin-bottom: 56px;
+  }
+
+  &.is-provider-youtube &__wrapper {
+    position: relative;
+    padding-top: 56.25%;
+    height: 0;
+
+    iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      right: 0;
+    }
+  }
+}
+
+.has-small-font-size {
+  font-size: 14px !important;
+  line-height: 1.4285714286;
+}
+
+@media (max-width: $sm) {
+  .content-styles {
+    .wp-block-heading {
+      margin-top: 48px;
+    }
+
+    ul {
+      padding-left: 0;
+
+      li {
+	&:before {
+	  top: 11px;
+	}
+      }
+    }
+  }
+
+  .wp-block-embed {
+    &.is-provider-youtube {
+      margin-bottom: 48px;
+    }
+  }
+}

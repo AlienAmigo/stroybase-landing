@@ -1,0 +1,100 @@
+.page-head {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 48px;
+  //background: linear-gradient(283.56deg, #B1C7FF -0.08%, #E3F2FF 100%);
+  background: rgba($color-theme-base, .15);
+  border-radius: 16px;
+  overflow: hidden;
+
+  &__img {
+    position: relative;
+    flex-shrink: 0;
+    width: 180px;
+    z-index: 2;
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    &.--mid240 {
+      width: 240px;
+    }
+
+    &.--mid {
+      width: 270px;
+    }
+
+    &.--author {
+      margin: -16px -16px -16px 0;
+    }
+  }
+
+  &__content {
+    position: relative;
+    max-width: 730px;
+    z-index: 2;
+
+    &.--full {
+      max-width: none;
+    }
+
+    &.--small {
+      max-width: 508px;
+    }
+
+    &.--mid {
+      max-width: 628px;
+    }
+  }
+
+  &__title {
+    margin-bottom: 10px;
+  }
+
+  &__bottom {
+    position: relative;
+    margin-top: 10px;
+    z-index: 2;
+  }
+}
+
+.page-lead-title {
+  margin-bottom: 0;
+
+  &__key {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: $text-color-dark-blue;
+  }
+}
+
+@media (max-width: $md) {
+  .page-head {
+    padding: 48px 40px;
+
+    &__title {
+      margin-bottom: 8px;
+    }
+
+    &__img {
+      &.--mid240 {
+	width: 180px;
+      }
+    }
+  }
+}
+
+@media (max-width: $sm) {
+  .page-head {
+    padding: 24px 16px;
+    border-radius: 10px;
+
+    &__img {
+      display: none;
+    }
+  }
+}

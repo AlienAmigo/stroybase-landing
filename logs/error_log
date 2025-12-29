@@ -1,0 +1,3 @@
+[Tue Nov 15 12:52:49.698928 2022] [ssl:warn] [pid 1973:tid 139807040428160] AH01909: RSA certificate configured for u1835287.plsk.regruhosting.ru:443 does NOT include an ID which matches the server name
+[Tue Nov 15 12:56:30.972113 2022] [ssl:warn] [pid 1973:tid 139807040428160] AH01909: RSA certificate configured for u1835287.plsk.regruhosting.ru:443 does NOT include an ID which matches the server name
+[Tue Nov 15 12:57:19.743110 2022] [ssl:warn] [pid 1973:tid 139807040428160] AH01909: RSA certificate configured for u1835287.plsk.regruhosting.ru:443 does NOT include an ID which matches the server name

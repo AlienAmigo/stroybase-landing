@@ -1,0 +1,74 @@
+*, *:before, *:after {
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 20px;
+  font-family: $font-theme;
+  line-height: 1.6;
+  color: $text-color-base;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: none;
+  -webkit-font-feature-settings: 'pnum' on, 'lnum' on;
+  font-feature-settings: 'pnum' on, 'lnum' on;
+
+  &.no-scroll {
+    overflow-y: hidden;
+  }
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  margin: 0 0 24px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: $md) {
+  body {
+    font-size: 18px;
+    line-height: 1.5555555556;
+  }
+}
+
+@media (max-width: $sm) {
+  body {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  ol {
+    &:not([class]) {
+      padding-left: 32px;
+
+      li {
+	padding-left: 0;
+      }
+
+      > li {
+	> ol {
+	  > li {
+	    padding-left: 0;
+	  }
+	}
+      }
+    }
+
+    &.ol-tree {
+      li {
+	&:before {
+	  left: 0;
+	}
+      }
+
+      > li {
+	padding-left: 32px;
+      }
+    }
+  }
+}

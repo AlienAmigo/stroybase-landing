@@ -1,0 +1,178 @@
+.container-footer {
+  margin-top: 64px;
+  background-color: $bg-color-grey;
+}
+
+.footer {
+  display: flex;
+  padding: 70px 0;
+  margin: 0 -15px;
+
+  &__col {
+    width: 33.3333334%;
+    padding: 0 15px;
+  }
+}
+
+.footer-logo {
+  display: block;
+  width: 99px;
+  margin-bottom: 24px;
+}
+
+.footer-partnership {
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.5;
+
+  &__key {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  &__val {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 20px;
+    color: $text-color-dark-blue;
+  }
+}
+
+.footer-tg {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow: hidden;
+
+  &__key {
+    width: 94px;
+    margin-right: 20px;
+  }
+
+  &__val {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 5px;
+    background: $color-theme-base;
+    transition: background-color $transition-base;
+
+    &:hover {
+      background: $color-theme-blue;
+    }
+  }
+
+  &__title {
+    display: none;
+  }
+}
+
+.footer-subscribe {
+  font-size: 16px;
+  line-height: 1.5;
+
+  &__key {
+    margin-bottom: 8px;
+  }
+
+  &__button {
+    position: relative;
+    display: inline-block;
+    padding: 15px 60px 15px 30px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 18px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background: $color-theme-base;
+    border-radius: 5px;
+    transition: background-color $transition-base;
+    cursor: pointer;
+
+    &:hover {
+      background: $color-theme-blue;
+    }
+
+    &:before {
+      position: absolute;
+      width: 20px;
+      height: 16px;
+      margin-top: -8px;
+      top: 50%;
+      right: 20px;
+      background: url("../img/mail.svg");
+      content: '';
+    }
+  }
+}
+
+.footer-bottom {
+  display: flex;
+  border-top: 1px solid $border-color-base;
+  padding: 20px 0;
+  font-size: 14px;
+  line-height: 1.4285714286;
+
+  &__copy {
+
+  }
+
+  &__link {
+    padding-left: 24px;
+
+    a {
+      color: $text-color-base;
+    }
+  }
+}
+
+@media (max-width: $sm) {
+  .footer {
+    flex-direction: column;
+    padding-top: 48px;
+    padding-bottom: 48px;
+
+    &__col {
+      width: 100%;
+    }
+  }
+
+  .footer-logo {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .footer-tg {
+    justify-content: center;
+  }
+
+  .footer-partnership {
+    text-align: center;
+  }
+
+  .footer-subscribe {
+    text-align: center;
+  }
+}
+
+@media (max-width: $xs) {
+  .footer-bottom {
+    flex-wrap: wrap;
+    text-align: center;
+
+    &__copy {
+      width: 100%;
+    }
+
+    &__link {
+      width: 100%;
+      padding-left: 0;
+      margin-top: 12px;
+    }
+  }
+}

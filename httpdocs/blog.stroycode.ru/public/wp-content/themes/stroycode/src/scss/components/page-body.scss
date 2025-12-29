@@ -1,0 +1,9 @@
+.page-body {
+  margin-top: 64px;
+}
+
+@media (max-width: $md) {
+  .page-body {
+    margin-top: 48px;
+  }
+}

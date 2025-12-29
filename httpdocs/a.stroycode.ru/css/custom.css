@@ -1,0 +1,14 @@
+@media screen and (max-width: 639px) {
+    .uc-mob-nav .t450__menu__content {
+        top: 0 !important;
+        right: 0 !important;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .t-checkboxes__wrapper fieldset label.t-checkbox__control{
+        font-size: 12px !important;
+        margin-right: 8px !important;
+        
+    }
+}

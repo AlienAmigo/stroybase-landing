@@ -1,0 +1,375 @@
+.docs-cols {
+  display: flex;
+  float-wrap: wrap;
+  margin: 0 -20px;
+
+  &__item {
+    width: 50%;
+    padding: 0 20px;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+}
+
+.docs-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+
+  &__item {
+    margin: 0 0 20px;
+  }
+
+  &__link {
+    font-weight: 500;
+    color: $text-color-blue;
+  }
+}
+
+.docs-body {
+  position: relative;
+  min-height: calc(100vh - 150px);
+  padding-right: 32px + 254px;
+
+  &__sticky {
+    float: right;
+    position: sticky;
+    top: $header-height + 40px - 24px;
+    margin-right: -1 * (32px + 254px);
+    width: 254px + 8px;
+  }
+
+  &__dropdown {
+    position: relative;
+    padding-top: 24px;
+
+    &:before,
+    &:after {
+      position: absolute;
+      height: 24px;
+      right: 8px;
+      left: 0;
+      content: '';
+      z-index: 20;
+    }
+
+    &:before {
+      top: 24px;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+
+    &:after {
+      bottom: 0;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 1) 100%);
+    }
+
+    &-title {
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 24px;
+      z-index: 30;
+      background: #fff;
+    }
+  }
+
+  &__scroll {
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+    scrollbar-color: #00000052 #0000;
+    scrollbar-width: thin;
+    max-height: calc(100vh - 150px - 24px);
+
+    &::-webkit-scrollbar {
+      height: 8px;
+      width: .8px
+    }
+
+    &:focus-within,
+    &:md-sidebar__scrollwrap:hover {
+      scrollbar-color: $border-color-base
+    }
+  }
+
+  &__button {
+    display: none;
+  }
+
+  .article {
+    padding-right: 0 !important;
+  }
+}
+
+.docs-contents {
+  padding: 12px 0;
+  margin: 0 -8px 0 0;
+  list-style-type: none;
+  font-size: 15px;
+  line-height: 1.333334;
+
+  &__item {
+    margin: 0;
+    padding: 12px 12px 12px 0;
+    border-bottom: 1px solid $border-color-base;
+
+    &:first-child {
+      border-top: 1px solid $border-color-base;
+    }
+  }
+
+  &__link {
+    display: inline-flex;
+    color: $text-color-base;
+
+    &.--parent {
+      position: relative;
+      padding-right: 32px;
+      cursor: pointer;
+
+      &:before {
+	position: absolute;
+	width: 16px;
+	height: 16px;
+	top: 3px;
+	right: 0;
+	transform: rotate(-90deg);;
+	background-image: url(../img/arrow-down-black.svg);
+	content: "";
+      }
+    }
+
+    &.--parent.--is-active {
+      font-weight: 600;
+
+      &:before {
+	transform: rotate(0deg);;
+      }
+    }
+  }
+
+  &__subnav {
+    display: none;
+    position: relative;
+    padding: 0 0 0 20px;
+    list-style-type: none;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4285714286;
+
+    &:before {
+      position: absolute;
+      border-left: 1px solid lighten($text-color-base, 50);
+      top: 6px;
+      left: 5px;
+      bottom: 6px;
+      content: '';
+    }
+
+    &.--is-active {
+      display: block;
+    }
+  }
+
+  &__subitem {
+    margin-top: 10px;
+  }
+
+  &__sublink {
+    display: inline-flex;
+    color: $text-color-base;
+
+    &.--is-active {
+      color: $text-color-dark-blue;
+      font-weight: 700;
+    }
+  }
+}
+
+@media (max-width: $md) {
+  .docs-body {
+    padding-right: 0;
+    //padding-top: 56px;
+
+    &__button {
+      position: relative;
+      display: block;
+      border: 1px solid $border-color-base;
+      padding: 13px 19px + 16px + 20px 13px 19px;
+      font-size: 14px;
+      line-height: 20px;
+      border-radius: 10px;
+
+      &:before {
+	position: absolute;
+	width: 16px;
+	height: 16px;
+	margin-top: -8px;
+	top: 50%;
+	right: 20px;
+	transform: rotate(0deg);;
+	background-image: url(../img/arrow-down-black.svg);
+	content: "";
+      }
+
+      &.--hidden {
+	opacity: 0;
+	overflow: hidden;
+      }
+    }
+
+    &__sticky {
+      //position: fixed;
+      float: none;
+      width: auto;
+      margin: 0 -1px 24px;
+      padding-top: 8px;
+      //width: 700px;
+      //margin-right: 0;
+      //margin-bottom: 24px;
+      //margin-left: -0.5 * 700px;
+      //padding: 8px 8px 0;
+      top: $header-height-sm;
+      //left: 50%;
+      background: #fff;
+      z-index: $z-index-base - 20;
+      border-radius: 0 0 8px 8px;
+    }
+
+    &__dropdown {
+      position: absolute;
+      display: none;
+      top: 100%;
+      height: auto;
+      padding-top: 24px;
+      right: 0;
+      left: 0;
+      background: #fff;
+      border: 1px solid $border-color-base;
+      margin: 8px 0 0;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, .2);
+      border-radius: 10px;
+      overflow: hidden;
+
+      &:before {
+	top: 28px;
+      }
+
+      &.--is-active {
+	display: block;
+      }
+
+      &-title {
+	padding: 8px 16px 0;
+	font-size: 16px;
+      }
+    }
+
+    $docs-content-h: $header-height-sm + 48px * 2 + 10px * 2 + 24px + 16px;
+
+    &__scroll {
+      position: static;
+      max-height: calc(100vh - $docs-content-h);
+      padding: 16px;
+    }
+  }
+
+  .docs-contents {
+    padding: 0;
+
+    &__item {
+      &:last-child {
+	border-bottom: 0;
+      }
+    }
+  }
+
+  .article {
+    margin-top: 24px;
+  }
+}
+
+//@media (max-width: $sm) {
+//  .docs-body {
+//    &__sticky {
+//      width: 630px - 32px;
+//      margin-left: -0.5 * (630px - 32px);
+//    }
+//  }
+//}
+
+.docs-pagination {
+  display: flex;
+  font-size: 14px;
+  line-height: 1.4285715;
+  background: $bg-color-blue;
+  padding: 24px;
+  border-radius: 16px;
+
+  &__prev,
+  &__next {
+    width: 50%;
+  }
+
+  &__prev {
+    padding-right: 20px;
+  }
+
+  &__next {
+    padding-left: 20px;
+    text-align: right;
+  }
+
+  &__label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+}
+
+@media (max-width: $xs) {
+
+}
+
+@media (max-width: $xs) {
+  .docs-cols {
+    flex-wrap: wrap;
+
+    &__item {
+      width: 100%;
+      margin-bottom: 24px;
+      font-size: 16px;
+
+      &:last-child {
+	margin-bottom: 0;
+      }
+    }
+  }
+
+  .docs-body {
+    &__sticky {
+      width: auto;
+      left: 8px;
+      right: 8px;
+      margin-left: 0;
+    }
+  }
+
+  .docs-pagination {
+    flex-wrap: wrap;
+
+    &__prev,
+    &__next {
+      width: 100%;
+      padding: 0;
+      text-align: center;
+    }
+
+    &__next {
+      margin-top: 20px;
+    }
+  }
+}
